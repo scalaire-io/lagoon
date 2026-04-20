@@ -1,0 +1,241 @@
+// ============================================
+// ✍️ TYPOGRAPHY TOKENS
+// ============================================
+// Single source of truth for all type decisions.
+// Exposed as CSS custom properties in base/_root.scss
+// ============================================
+
+
+// --------------------------------------------
+// 🔤 Tier 1: Font Families
+// --------------------------------------------
+
+$font-heading: 'Inter Tight', system-ui, sans-serif;
+$font-body:    'Inter', system-ui, sans-serif;
+$font-mono:    'JetBrains Mono', 'Courier New', monospace;
+
+
+// --------------------------------------------
+// ⚖️ Tier 1: Font Weights
+// --------------------------------------------
+
+$font-weight-regular:   400;
+$font-weight-medium:    500;
+$font-weight-semibold:  600;
+$font-weight-bold:      700;
+
+
+// --------------------------------------------
+// 📐 Tier 1: Primitive Type Scale
+// --------------------------------------------
+// Base: 16px = 1rem
+// All values in rem — respects browser font settings
+// --------------------------------------------
+
+$text-xs:   0.75rem;    // 12px
+$text-sm:   0.875rem;   // 14px
+$text-base: 1rem;       // 16px  ← body base
+$text-md:   1.125rem;   // 18px
+$text-lg:   1.25rem;    // 20px
+$text-xl:   1.5rem;     // 24px
+$text-2xl:  1.75rem;    // 28px
+$text-3xl:  2rem;       // 32px
+$text-4xl:  2.5rem;     // 40px
+$text-5xl:  3rem;       // 48px
+$text-6xl:  3.75rem;    // 60px
+$text-7xl:  4.5rem;     // 72px  ← hero / display
+
+
+// --------------------------------------------
+// 📏 Tier 1: Line Heights
+// --------------------------------------------
+// Tighter for large headings, looser for body text
+
+$leading-none:    1;      // display / hero
+$leading-tight:   1.2;    // h1, h2
+$leading-snug:    1.3;    // h3, h4
+$leading-normal:  1.5;    // body text
+$leading-relaxed: 1.625;  // long-form / article
+$leading-loose:   1.75;   // captions, small text
+
+
+// --------------------------------------------
+// 🔡 Tier 1: Letter Spacing (Tracking)
+// --------------------------------------------
+
+$tracking-tighter: -0.04em;   // large display headings
+$tracking-tight:   -0.02em;   // h1, h2
+$tracking-normal:   0em;      // body, h3+
+$tracking-wide:     0.025em;  // UI labels
+$tracking-wider:    0.05em;   // tags, badges, caps
+$tracking-widest:   0.1em;    // overlines, eyebrows
+
+
+// --------------------------------------------
+// 🎯 Tier 2: Semantic / Alias Tokens
+// --------------------------------------------
+
+
+// --- Display / Hero ---
+// Large marketing and hero section text
+
+$type-display-size:           $text-7xl;
+$type-display-weight:         $font-weight-bold;
+$type-display-line-height:    $leading-none;
+$type-display-letter-spacing: $tracking-tighter;
+$type-display-font:           $font-heading;
+
+// --- Heading 1 ---
+$type-h1-size:           $text-6xl;
+$type-h1-weight:         $font-weight-bold;
+$type-h1-line-height:    $leading-none;
+$type-h1-letter-spacing: $tracking-tighter;
+$type-h1-font:           $font-heading;
+
+// --- Heading 2 ---
+$type-h2-size:           $text-5xl;
+$type-h2-weight:         $font-weight-bold;
+$type-h2-line-height:    $leading-tight;
+$type-h2-letter-spacing: $tracking-tight;
+$type-h2-font:           $font-heading;
+
+// --- Heading 3 ---
+$type-h3-size:           $text-4xl;
+$type-h3-weight:         $font-weight-semibold;
+$type-h3-line-height:    $leading-tight;
+$type-h3-letter-spacing: $tracking-tight;
+$type-h3-font:           $font-heading;
+
+// --- Heading 4 ---
+$type-h4-size:           $text-3xl;
+$type-h4-weight:         $font-weight-semibold;
+$type-h4-line-height:    $leading-snug;
+$type-h4-letter-spacing: $tracking-normal;
+$type-h4-font:           $font-heading;
+
+// --- Heading 5 ---
+$type-h5-size:           $text-2xl;
+$type-h5-weight:         $font-weight-semibold;
+$type-h5-line-height:    $leading-snug;
+$type-h5-letter-spacing: $tracking-normal;
+$type-h5-font:           $font-heading;
+
+// --- Heading 6 ---
+$type-h6-size:           $text-xl;
+$type-h6-weight:         $font-weight-semibold;
+$type-h6-line-height:    $leading-snug;
+$type-h6-letter-spacing: $tracking-normal;
+$type-h6-font:           $font-heading;
+
+// --- Body (default) ---
+$type-body-size:           $text-base;
+$type-body-weight:         $font-weight-regular;
+$type-body-line-height:    $leading-normal;
+$type-body-letter-spacing: $tracking-normal;
+$type-body-font:           $font-body;
+
+// --- Body Large ---
+$type-body-lg-size:           $text-md;
+$type-body-lg-weight:         $font-weight-regular;
+$type-body-lg-line-height:    $leading-normal;
+$type-body-lg-letter-spacing: $tracking-normal;
+$type-body-lg-font:           $font-body;
+
+// --- Body Small ---
+$type-body-sm-size:           $text-sm;
+$type-body-sm-weight:         $font-weight-regular;
+$type-body-sm-line-height:    $leading-normal;
+$type-body-sm-letter-spacing: $tracking-normal;
+$type-body-sm-font:           $font-body;
+
+// --- Long-form / Article ---
+$type-prose-size:           $text-md;
+$type-prose-weight:         $font-weight-regular;
+$type-prose-line-height:    $leading-relaxed;
+$type-prose-letter-spacing: $tracking-normal;
+$type-prose-font:           $font-body;
+
+// --- UI Label ---
+$type-label-size:           $text-sm;
+$type-label-weight:         $font-weight-medium;
+$type-label-line-height:    $leading-normal;
+$type-label-letter-spacing: $tracking-wide;
+$type-label-font:           $font-body;
+
+// --- Caption ---
+$type-caption-size:           $text-xs;
+$type-caption-weight:         $font-weight-regular;
+$type-caption-line-height:    $leading-loose;
+$type-caption-letter-spacing: $tracking-normal;
+$type-caption-font:           $font-body;
+
+// --- Overline / Eyebrow ---
+// Small uppercase label above a heading
+$type-overline-size:           $text-xs;
+$type-overline-weight:         $font-weight-medium;
+$type-overline-line-height:    $leading-normal;
+$type-overline-letter-spacing: $tracking-widest;
+$type-overline-font:           $font-body;
+
+// --- Badge / Tag ---
+$type-badge-size:           $text-xs;
+$type-badge-weight:         $font-weight-medium;
+$type-badge-line-height:    $leading-none;
+$type-badge-letter-spacing: $tracking-wider;
+$type-badge-font:           $font-body;
+
+// --- Code / Mono ---
+$type-code-size:           $text-sm;
+$type-code-weight:         $font-weight-regular;
+$type-code-line-height:    $leading-relaxed;
+$type-code-letter-spacing: $tracking-normal;
+$type-code-font:           $font-mono;
+
+// --- Data / Table ---
+$type-data-size:           $text-sm;
+$type-data-weight:         $font-weight-regular;
+$type-data-line-height:    $leading-normal;
+$type-data-letter-spacing: $tracking-normal;
+$type-data-font:           $font-mono;
+
+
+// --------------------------------------------
+// 🗺️ Maps — for loops & utility generation
+// --------------------------------------------
+
+$font-families: (
+        'heading': $font-heading,
+        'body':    $font-body,
+        'mono':    $font-mono,
+);
+
+$font-weights: (
+        'regular':  $font-weight-regular,
+        'medium':   $font-weight-medium,
+        'semibold': $font-weight-semibold,
+        'bold':     $font-weight-bold,
+);
+
+$type-scale: (
+        'xs':   $text-xs,
+        'sm':   $text-sm,
+        'base': $text-base,
+        'md':   $text-md,
+        'lg':   $text-lg,
+        'xl':   $text-xl,
+        '2xl':  $text-2xl,
+        '3xl':  $text-3xl,
+        '4xl':  $text-4xl,
+        '5xl':  $text-5xl,
+        '6xl':  $text-6xl,
+        '7xl':  $text-7xl,
+);
+
+$tracking-scale: (
+        'tighter': $tracking-tighter,
+        'tight':   $tracking-tight,
+        'normal':  $tracking-normal,
+        'wide':    $tracking-wide,
+        'wider':   $tracking-wider,
+        'widest':  $tracking-widest,
+);

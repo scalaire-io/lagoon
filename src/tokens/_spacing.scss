@@ -1,0 +1,78 @@
+// ============================================
+// 📐 SPACING TOKENS
+// ============================================
+// Base unit: 4px
+// All values in rem — base 16px
+// ============================================
+
+
+// --------------------------------------------
+// Tier 1: Base Unit
+// --------------------------------------------
+
+$spacing-unit: 0.25rem; // 4px
+
+
+// --------------------------------------------
+// Tier 1: Primitive Scale
+// --------------------------------------------
+
+$space-0:   0;                        //  0px
+$space-1:   $spacing-unit;            //  4px
+$space-2:   $spacing-unit * 2;        //  8px
+$space-3:   $spacing-unit * 3;        //  12px
+$space-4:   $spacing-unit * 4;        //  16px
+$space-5:   $spacing-unit * 5;        //  20px
+$space-6:   $spacing-unit * 6;        //  24px
+$space-8:   $spacing-unit * 8;        //  32px
+$space-10:  $spacing-unit * 10;       //  40px
+$space-12:  $spacing-unit * 12;       //  48px
+$space-16:  $spacing-unit * 16;       //  64px
+$space-20:  $spacing-unit * 20;       //  80px
+$space-24:  $spacing-unit * 24;       //  96px
+$space-32:  $spacing-unit * 32;       // 128px
+
+
+// --------------------------------------------
+// Tier 2: Semantic Aliases
+// --------------------------------------------
+// Named by intent — use these in components
+
+$space-inset-xs:  $space-1;   // tight inner padding (badges, tags)
+$space-inset-sm:  $space-2;   // compact inner padding (buttons, inputs)
+$space-inset-md:  $space-4;   // default inner padding (cards, panels)
+$space-inset-lg:  $space-6;   // generous inner padding (sections)
+$space-inset-xl:  $space-8;   // large inner padding (hero areas)
+
+$space-stack-xs:  $space-2;   // tight vertical gap between elements
+$space-stack-sm:  $space-3;   // small vertical gap
+$space-stack-md:  $space-6;   // default vertical gap
+$space-stack-lg:  $space-10;  // section-level vertical gap
+$space-stack-xl:  $space-16;  // page-level vertical gap
+
+$space-inline-xs: $space-1;   // tight horizontal gap (icon + label)
+$space-inline-sm: $space-2;   // small horizontal gap
+$space-inline-md: $space-4;   // default horizontal gap
+$space-inline-lg: $space-6;   // wide horizontal gap
+
+
+// --------------------------------------------
+// Map for CSS custom properties generation
+// --------------------------------------------
+
+$spacing-scale: (
+        '0':  $space-0,
+        '1':  $space-1,
+        '2':  $space-2,
+        '3':  $space-3,
+        '4':  $space-4,
+        '5':  $space-5,
+        '6':  $space-6,
+        '8':  $space-8,
+        '10': $space-10,
+        '12': $space-12,
+        '16': $space-16,
+        '20': $space-20,
+        '24': $space-24,
+        '32': $space-32,
+);

@@ -1,0 +1,232 @@
+@use '../tokens' as *;
+
+:root {
+  // Brand
+  --color-primary:         #{$color-primary};
+  --color-primary-light:   #{$color-primary-light};
+  --color-primary-dark:    #{$color-primary-dark};
+  --color-primary-bg:      #{$color-primary-bg};
+  --color-secondary:       #{$color-secondary};
+  --color-accent:          #{$color-accent};
+  --color-accent-light:    #{$color-accent-light};
+  --color-accent-bg:       #{$color-accent-bg};
+
+  // Surfaces
+  --color-background:      #{$color-background};
+  --color-surface:         #{$color-surface};
+  --color-surface-raised:  #{$color-surface-raised};
+  --color-surface-overlay: #{$color-surface-overlay};
+
+  // Text
+  --color-text-primary:    #{$color-text-primary};
+  --color-text-secondary:  #{$color-text-secondary};
+  --color-text-muted:      #{$color-text-muted};
+  --color-text-inverse:    #{$color-text-inverse};
+
+  // Borders
+  --color-border:          #{$color-border};
+  --color-border-light:    #{$color-border-light};
+  --color-border-focus:    #{$color-border-focus};
+
+  // Feedback
+  --color-success:         #{$color-success};
+  --color-success-bg:      #{$color-success-bg};
+  --color-danger:          #{$color-danger};
+  --color-danger-bg:       #{$color-danger-bg};
+  --color-warning:         #{$color-warning};
+  --color-warning-bg:      #{$color-warning-bg};
+  --color-info:            #{$color-info};
+  --color-info-bg:         #{$color-info-bg};
+
+  // States
+  --color-hover:           #{$color-hover};
+  --color-active:          #{$color-active};
+  --color-disabled:        #{$color-disabled};
+  --color-focus-ring:      #{$color-focus-ring};
+
+  // ── Font Families ──
+  --font-heading: #{$font-heading};
+  --font-body:    #{$font-body};
+  --font-mono:    #{$font-mono};
+
+  // ── Font Weights ──
+  --font-weight-regular:  #{$font-weight-regular};
+  --font-weight-medium:   #{$font-weight-medium};
+  --font-weight-semibold: #{$font-weight-semibold};
+  --font-weight-bold:     #{$font-weight-bold};
+
+  // ── Type Scale ──
+  --text-xs:   #{$text-xs};
+  --text-sm:   #{$text-sm};
+  --text-base: #{$text-base};
+  --text-md:   #{$text-md};
+  --text-lg:   #{$text-lg};
+  --text-xl:   #{$text-xl};
+  --text-2xl:  #{$text-2xl};
+  --text-3xl:  #{$text-3xl};
+  --text-4xl:  #{$text-4xl};
+  --text-5xl:  #{$text-5xl};
+  --text-6xl:  #{$text-6xl};
+  --text-7xl:  #{$text-7xl};
+
+  // ── Line Heights ──
+  --leading-none:    #{$leading-none};
+  --leading-tight:   #{$leading-tight};
+  --leading-snug:    #{$leading-snug};
+  --leading-normal:  #{$leading-normal};
+  --leading-relaxed: #{$leading-relaxed};
+  --leading-loose:   #{$leading-loose};
+
+  // ── Letter Spacing ──
+  --tracking-tighter: #{$tracking-tighter};
+  --tracking-tight:   #{$tracking-tight};
+  --tracking-normal:  #{$tracking-normal};
+  --tracking-wide:    #{$tracking-wide};
+  --tracking-wider:   #{$tracking-wider};
+  --tracking-widest:  #{$tracking-widest};
+
+  // ── Semantic: Display ──
+  --type-display-font:           #{$type-display-font};
+  --type-display-size:           #{$type-display-size};
+  --type-display-weight:         #{$type-display-weight};
+  --type-display-line-height:    #{$type-display-line-height};
+  --type-display-letter-spacing: #{$type-display-letter-spacing};
+
+  // ── Semantic: Headings ──
+  --type-h1-font:           #{$type-h1-font};
+  --type-h1-size:           #{$type-h1-size};
+  --type-h1-weight:         #{$type-h1-weight};
+  --type-h1-line-height:    #{$type-h1-line-height};
+  --type-h1-letter-spacing: #{$type-h1-letter-spacing};
+
+  --type-h2-font:           #{$type-h2-font};
+  --type-h2-size:           #{$type-h2-size};
+  --type-h2-weight:         #{$type-h2-weight};
+  --type-h2-line-height:    #{$type-h2-line-height};
+  --type-h2-letter-spacing: #{$type-h2-letter-spacing};
+
+  --type-h3-font:           #{$type-h3-font};
+  --type-h3-size:           #{$type-h3-size};
+  --type-h3-weight:         #{$type-h3-weight};
+  --type-h3-line-height:    #{$type-h3-line-height};
+  --type-h3-letter-spacing: #{$type-h3-letter-spacing};
+
+  --type-h4-font:           #{$type-h4-font};
+  --type-h4-size:           #{$type-h4-size};
+  --type-h4-weight:         #{$type-h4-weight};
+  --type-h4-line-height:    #{$type-h4-line-height};
+  --type-h4-letter-spacing: #{$type-h4-letter-spacing};
+
+  --type-h5-font:           #{$type-h5-font};
+  --type-h5-size:           #{$type-h5-size};
+  --type-h5-weight:         #{$type-h5-weight};
+  --type-h5-line-height:    #{$type-h5-line-height};
+  --type-h5-letter-spacing: #{$type-h5-letter-spacing};
+
+  --type-h6-font:           #{$type-h6-font};
+  --type-h6-size:           #{$type-h6-size};
+  --type-h6-weight:         #{$type-h6-weight};
+  --type-h6-line-height:    #{$type-h6-line-height};
+  --type-h6-letter-spacing: #{$type-h6-letter-spacing};
+
+  // ── Semantic: Body ──
+  --type-body-font:           #{$type-body-font};
+  --type-body-size:           #{$type-body-size};
+  --type-body-weight:         #{$type-body-weight};
+  --type-body-line-height:    #{$type-body-line-height};
+  --type-body-letter-spacing: #{$type-body-letter-spacing};
+
+  --type-body-lg-font:           #{$type-body-lg-font};
+  --type-body-lg-size:           #{$type-body-lg-size};
+  --type-body-lg-weight:         #{$type-body-lg-weight};
+  --type-body-lg-line-height:    #{$type-body-lg-line-height};
+  --type-body-lg-letter-spacing: #{$type-body-lg-letter-spacing};
+
+  --type-body-sm-font:           #{$type-body-sm-font};
+  --type-body-sm-size:           #{$type-body-sm-size};
+  --type-body-sm-weight:         #{$type-body-sm-weight};
+  --type-body-sm-line-height:    #{$type-body-sm-line-height};
+  --type-body-sm-letter-spacing: #{$type-body-sm-letter-spacing};
+
+  // ── Semantic: Prose ──
+  --type-prose-font:           #{$type-prose-font};
+  --type-prose-size:           #{$type-prose-size};
+  --type-prose-weight:         #{$type-prose-weight};
+  --type-prose-line-height:    #{$type-prose-line-height};
+  --type-prose-letter-spacing: #{$type-prose-letter-spacing};
+
+  // ── Semantic: UI ──
+  --type-label-font:           #{$type-label-font};
+  --type-label-size:           #{$type-label-size};
+  --type-label-weight:         #{$type-label-weight};
+  --type-label-line-height:    #{$type-label-line-height};
+  --type-label-letter-spacing: #{$type-label-letter-spacing};
+
+  --type-caption-font:           #{$type-caption-font};
+  --type-caption-size:           #{$type-caption-size};
+  --type-caption-weight:         #{$type-caption-weight};
+  --type-caption-line-height:    #{$type-caption-line-height};
+  --type-caption-letter-spacing: #{$type-caption-letter-spacing};
+
+  --type-overline-font:           #{$type-overline-font};
+  --type-overline-size:           #{$type-overline-size};
+  --type-overline-weight:         #{$type-overline-weight};
+  --type-overline-line-height:    #{$type-overline-line-height};
+  --type-overline-letter-spacing: #{$type-overline-letter-spacing};
+
+  --type-badge-font:           #{$type-badge-font};
+  --type-badge-size:           #{$type-badge-size};
+  --type-badge-weight:         #{$type-badge-weight};
+  --type-badge-line-height:    #{$type-badge-line-height};
+  --type-badge-letter-spacing: #{$type-badge-letter-spacing};
+
+  // ── Semantic: Code / Data ──
+  --type-code-font:           #{$type-code-font};
+  --type-code-size:           #{$type-code-size};
+  --type-code-weight:         #{$type-code-weight};
+  --type-code-line-height:    #{$type-code-line-height};
+  --type-code-letter-spacing: #{$type-code-letter-spacing};
+
+  --type-data-font:           #{$type-data-font};
+  --type-data-size:           #{$type-data-size};
+  --type-data-weight:         #{$type-data-weight};
+  --type-data-line-height:    #{$type-data-line-height};
+  --type-data-letter-spacing: #{$type-data-letter-spacing};
+
+
+  // ── Primitive Scale ──
+  --space-0:   #{$space-0};
+  --space-1:   #{$space-1};
+  --space-2:   #{$space-2};
+  --space-3:   #{$space-3};
+  --space-4:   #{$space-4};
+  --space-5:   #{$space-5};
+  --space-6:   #{$space-6};
+  --space-8:   #{$space-8};
+  --space-10:  #{$space-10};
+  --space-12:  #{$space-12};
+  --space-16:  #{$space-16};
+  --space-20:  #{$space-20};
+  --space-24:  #{$space-24};
+  --space-32:  #{$space-32};
+
+  // ── Semantic: Inset (padding) ──
+  --space-inset-xs: #{$space-inset-xs};
+  --space-inset-sm: #{$space-inset-sm};
+  --space-inset-md: #{$space-inset-md};
+  --space-inset-lg: #{$space-inset-lg};
+  --space-inset-xl: #{$space-inset-xl};
+
+  // ── Semantic: Stack (vertical gap) ──
+  --space-stack-xs: #{$space-stack-xs};
+  --space-stack-sm: #{$space-stack-sm};
+  --space-stack-md: #{$space-stack-md};
+  --space-stack-lg: #{$space-stack-lg};
+  --space-stack-xl: #{$space-stack-xl};
+
+  // ── Semantic: Inline (horizontal gap) ──
+  --space-inline-xs: #{$space-inline-xs};
+  --space-inline-sm: #{$space-inline-sm};
+  --space-inline-md: #{$space-inline-md};
+  --space-inline-lg: #{$space-inline-lg};
+}
